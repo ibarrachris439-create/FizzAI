@@ -1,0 +1,9 @@
+# Allow all search engines to index everything
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://fizzai.net/sitemap.xml
+
+# Block access to admin/internal areas (if any in future)
+Disallow: /api/
